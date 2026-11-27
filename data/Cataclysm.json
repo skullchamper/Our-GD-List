@@ -8,5 +8,11 @@
     "percentToQualify": "67",
     "password": "idk",
     "records": [
+         {
+            "user": "Pointless",
+            "link": "https://youtu.be/J90L73YOR3k?si=6-ym3dg3KaPJbgHU",
+            "percent": 100,
+            "hz": 240
+         }
         ]
 }
