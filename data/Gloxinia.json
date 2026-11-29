@@ -8,5 +8,11 @@
     "percentToQualify": "75",
     "password": "idk",
     "records": [
+         {
+            "user": "Lucas",
+            "link": "https://youtu.be/n9VyGbeEs1E?si=hs0ez1zuCJfyHdFt",
+            "percent": 100,
+            "hz": 240
+         }
         ]
 }
