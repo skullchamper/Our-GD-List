@@ -8,5 +8,11 @@
     "percentToQualify": "35",
     "password": "idk",
     "records": [
+         {
+            "user": "Linus",
+            "link": "https://youtu.be/mHpQPFwpzdw?si=hf1F53u9uU8Nf2Xp",
+            "percent": 100,
+            "hz": 240
+         }
         ]
 }
