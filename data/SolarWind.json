@@ -8,5 +8,11 @@
     "percentToQualify": "84",
     "password": "idk",
     "records": [
+         {
+            "user": "NotEliteGD",
+            "link": "https://youtu.be/F7DJjOq2aAo?si=wnYQmNGQ3QCa-nwp",
+            "percent": 100,
+            "hz": 240
+         }
         ]
 }
